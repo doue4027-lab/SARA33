@@ -1,0 +1,69 @@
+*{box-sizing:border-box}
+:root{--ink:#650018;--muted:#a94b60;--pink:#ff6b81;--deep:#c90032;--cream:#fff5f6}
+html,body{margin:0;min-height:100%;font-family:"Playfair Display",serif;color:var(--ink)}
+body{min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 15%,#fff4f5 0%,#ffd8de 42%,#ef9aaa 100%);position:relative}
+.ambient{position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 12% 80%,#fff8 0 2px,transparent 3px),radial-gradient(circle at 86% 20%,#fff9 0 2px,transparent 3px);opacity:.8}
+main{position:relative;z-index:1;min-height:100vh}
+.screen{min-height:100vh;width:100%;padding:70px 22px 100px;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;animation:appear .8s ease both}
+.screen.active{display:flex}
+@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.tiny-label,.section-kicker{font:600 10px/1.5 Arial,sans-serif;letter-spacing:3px;color:#a93b50}
+.tiny-label span{color:#d9435d;padding:0 8px}
+.hero-orbit{height:190px;width:190px;position:relative;display:grid;place-items:center;margin:34px 0 18px}
+.orbit{position:absolute;border:1px solid #e27b8b;border-radius:50%;inset:8px;animation:rotate 18s linear infinite}
+.orbit-two{inset:23px;border-style:dashed;animation-direction:reverse;animation-duration:24s}
+@keyframes rotate{to{transform:rotate(360deg)}}
+.heart-core{width:102px;height:102px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff,#ffd0d7);box-shadow:0 12px 40px #d9435d55,inset 0 0 0 1px #fff;font-size:64px;color:#c90032}
+.orbit-star{position:absolute;color:#c90032;font-size:22px;background:#ffe1e5;padding:0 6px}
+.star-a{top:12px;right:28px}.star-b{bottom:18px;left:20px}
+.eyebrow{font:italic 14px Arial,sans-serif;letter-spacing:.5px;color:#a87990;margin:12px 0 8px}
+h1{font-size:clamp(48px,10vw,82px);line-height:.98;font-weight:500;margin:10px 0 18px;letter-spacing:-2px}
+h1 em,h2 em{font-weight:500;color:#c90032}
+.intro,.memory-copy,.final-copy{font:14px/1.9 Arial,sans-serif;color:#9d7188;margin:0 0 26px}
+.primary-btn{border:0;border-radius:50px;padding:16px 27px;background:linear-gradient(120deg,#e9435e,#b9002b);color:white;font:600 12px Arial,sans-serif;letter-spacing:.6px;box-shadow:0 10px 24px #cf6c9850;cursor:pointer;transition:.25s}
+.primary-btn:hover,.voice-btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px #cf6c9855}
+.primary-btn span{padding-left:12px;font-size:17px;vertical-align:-2px}
+.bottom-note{position:absolute;bottom:30px;font:9px Arial,sans-serif;letter-spacing:2.5px;color:#bd91a6}
+.flower{font-size:45px;color:#d77da3;margin:28px 0 10px}
+h2{font-size:clamp(35px,7vw,55px);font-weight:500;line-height:1.08;letter-spacing:-1px;margin:10px 0 25px}
+.letter-card{width:min(100%,570px);position:relative;overflow:hidden;padding:30px clamp(22px,5vw,48px);border:1px solid #fff;background:linear-gradient(145deg,#fffdfd,#fff0f2);border-radius:7px 7px 22px 22px;box-shadow:0 20px 55px #b85c8530;text-align:right}
+.letter-card:before{content:"";position:absolute;inset:9px;border:1px solid #f2b9c2;pointer-events:none}
+.card-glow{position:absolute;width:180px;height:180px;border-radius:50%;background:#ffd9e8;filter:blur(50px);opacity:.5;top:-100px;left:-70px}
+.letter-top{position:relative;font:700 23px "Cairo",sans-serif;color:#c66b91;margin-bottom:18px}
+.arabic{position:relative;font:500 clamp(15px,2.4vw,18px)/2.05 "Cairo",sans-serif;color:#765267;text-align:right;margin:0}
+.letter-sign{position:relative;text-align:left;font:italic 13px "Playfair Display",serif;color:#b67a95;margin-top:22px}
+.letter-sign span{color:#c90032;padding-left:5px}
+.next-btn{margin-top:28px}
+.wish-moon{font-size:70px;color:#d52c4b;margin:26px 0 5px;text-shadow:0 0 30px #e8a5c2}
+.wish-grid{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:4px 0 18px}
+.wish{width:135px;min-height:125px;border:1px solid #fff;background:#fff9fc99;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 10px 30px #c86d9220}
+.wish span{font-size:27px;color:#c90032;margin-bottom:7px}.wish b{font:600 13px Arial,sans-serif;color:#93627d}.wish small{font:11px Arial,sans-serif;color:#b48da1;margin-top:5px}
+.final-halo{position:absolute;width:290px;height:290px;border-radius:50%;background:#ffb8c4;filter:blur(65px);opacity:.55}
+.final-screen>*:not(.final-halo){z-index:1}
+.headphone{height:100px;width:100px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff,#ffdfeb);color:#c90032;font-size:47px;box-shadow:0 12px 40px #d9435d45;margin:30px 0 22px}
+.final-copy{margin-top:-8px}
+.voice-btn{display:flex;align-items:center;gap:15px;text-align:left;border:1px solid #fff;background:linear-gradient(120deg,#fff,#fff0f6);border-radius:18px;padding:15px 23px;min-width:min(100%,280px);color:#8f5875;box-shadow:0 12px 30px #bd6b8c30;cursor:pointer;transition:.25s}
+.play-icon{height:42px;width:42px;border-radius:50%;display:grid;place-items:center;background:#c90032;color:#fff;font:13px Arial,sans-serif;padding-left:2px}
+.voice-btn b{display:block;font:600 13px Arial,sans-serif}.voice-btn small{display:block;font:11px Arial,sans-serif;color:#b38ba0;margin-top:5px}
+.closing{font:600 21px "Cairo",sans-serif;color:#bd628d;margin:30px 0 5px}
+.replay-btn{border:0;background:none;color:#ad7892;text-decoration:underline;text-underline-offset:4px;font:12px Arial,sans-serif;cursor:pointer;margin-top:18px}
+.music-pill{position:fixed;z-index:5;top:18px;right:18px;display:flex;align-items:center;gap:9px;padding:7px 13px 7px 7px;border:1px solid #fff;background:#fff9;border-radius:30px;box-shadow:0 5px 20px #b85c8520;backdrop-filter:blur(10px)}
+.music-pill button{border:0;width:30px;height:30px;border-radius:50%;background:#c90032;color:#fff;font-size:17px;cursor:pointer}
+.music-pill span{font:10px Arial,sans-serif;color:#a36e88}
+.progress-dots{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:7px;z-index:5}
+.dot{width:5px;height:5px;border-radius:50%;background:#e69aa7;transition:.3s}.dot.current{width:20px;border-radius:8px;background:#c90032}
+.sparkles,.floating-hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.sparkle{position:absolute;color:#fff;font-size:12px;opacity:0;animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:.9;transform:scale(1.2)}}
+.heart-float{position:absolute;bottom:-30px;color:#e3294d;opacity:0;animation:floatUp linear forwards}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.5}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:480px){.screen{padding-top:75px;padding-bottom:90px}.hero-orbit{height:165px;width:165px}.heart-core{width:88px;height:88px;font-size:55px}.letter-card{padding:25px 20px}.wish{width:calc(33.33% - 9px);min-width:95px}.wish-grid{gap:8px}.music-pill{top:12px;right:12px}}
+
+/* English birthday note */
+.english-message{direction:ltr;text-align:center;font:500 clamp(16px,2.5vw,19px)/1.9 "Playfair Display",serif;color:#702033}
+.letter-top{color:#b4002c}
+
+.video-frame{width:min(100%,620px);padding:9px;border:1px solid #fff;border-radius:22px;background:linear-gradient(145deg,#fff9,#ffe2e8);box-shadow:0 18px 48px #a9003030;overflow:hidden}
+.video-frame video{display:block;width:100%;max-height:62vh;aspect-ratio:16/9;object-fit:contain;background:#28000b;border-radius:15px}
+.video-screen .wish-moon{margin:14px 0 0}
+.video-screen h2{margin-bottom:15px}

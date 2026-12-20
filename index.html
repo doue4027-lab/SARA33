@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8f001b" />
+  <title>For Sara ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="sparkles" aria-hidden="true" id="sparkles"></div>
+  <div class="floating-hearts" aria-hidden="true" id="hearts"></div>
+
+  <main>
+    <section class="screen hero active" id="welcome">
+      <div class="tiny-label"><span>✦</span> A LITTLE WORLD MADE FOR YOU <span>✦</span></div>
+      <div class="hero-orbit">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="heart-core">♡</div>
+        <span class="orbit-star star-a">✧</span><span class="orbit-star star-b">✦</span>
+      </div>
+      <p class="eyebrow">to the girl who makes everything brighter</p>
+      <h1>Happy Birthday,<br><em>Sara</em></h1>
+      <p class="intro">I made a little something for you.<br>Take a breath, make a wish, and come in. ♡</p>
+      <button class="primary-btn" id="startBtn">Open Your Surprise <span>♡</span></button>
+      <div class="bottom-note">MADE WITH LOVE · JUST FOR SARA</div>
+    </section>
+
+    <section class="screen letter-screen" id="letter">
+      <div class="section-kicker">A NOTE FROM MY HEART</div>
+      <div class="flower">❀</div>
+      <h2>A little reminder<br><em>of how special you are</em></h2>
+      <article class="letter-card">
+        <div class="card-glow"></div>
+        <div class="letter-top" dir="rtl">كل سنه وانت طيبه يا سرسورتيييي❤️❤️</div>
+        <p class="arabic" dir="rtl">
+          حبيبة قلبي ونور عيني بحبك اوي اوي اوي كل سنه وانتي معايا يا نور عيني يا رب نفضل سوا طول العمر واشوفك بتكبري دايما قصاد عيني ومعايا ويارب منبعدش عن بعض ابدا ابدا ابدا بحبك اوي يا نور عيني والله بشكرك علي كل لحظه عيشتها معاكي ودايما مبسوط وانا معاكي في كل لحظه في كل فنتو ثانيه والله😂❤️
+          <br><br>
+          بحبك اوي كل سنه وانت طيبه يا نور عيني❤️❤️❤️💗🌎
+        </p>
+        <div class="letter-sign" dir="rtl">♡</div>
+      </article>
+      <button class="primary-btn next-btn" data-next="memory">Keep going <span>→</span></button>
+    </section>
+
+    <section class="screen memory-screen video-screen" id="memory">
+      <div class="section-kicker">A LITTLE MEMORY FOR YOU</div>
+      <div class="wish-moon">♡</div>
+      <h2>Just for you,<br><em>my Sarsorty</em></h2>
+      <p class="memory-copy">I saved this little surprise especially for you. ❤️</p>
+      <div class="video-frame">
+        <video id="saraVideo" controls playsinline preload="metadata">
+          <source src="assets/sara-video.mp4" type="video/mp4">
+          Your browser does not support this video.
+        </video>
+      </div>
+      <button class="primary-btn next-btn" data-next="final">One Last Surprise <span>♡</span></button>
+    </section>
+
+    <section class="screen final-screen" id="final">
+      <div class="final-halo"></div>
+      <div class="section-kicker">JUST ONE MORE THING…</div>
+      <div class="headphone">♫</div>
+      <h2>A message<br><em>from me to you</em></h2>
+      <p class="final-copy">I wanted you to hear this one in my own voice.</p>
+      <button class="voice-btn" id="voiceBtn"><span class="play-icon">▶</span><span><b id="voiceLabel">Play My Voice</b><small>A little message, just for you</small></span></button>
+      <audio id="voiceAudio" preload="metadata" src="assets/my-voice.mp3"></audio>
+      <p class="closing" dir="rtl">كل سنة وإنتِ طيبة يا سارا ♡</p>
+      <button class="replay-btn" id="replayBtn">Start the journey again ↗</button>
+      <div class="bottom-note">WITH ALL MY HEART · SARA ♡</div>
+    </section>
+  </main>
+
+  <div class="music-pill" id="musicPill">
+    <button id="musicToggle" aria-label="Toggle music">♫</button>
+    <span id="musicStatus">Music is ready</span>
+    <audio id="bgMusic" autoplay playsinline preload="auto" loop src="assets/sara-song.mp3"></audio>
+  </div>
+  <div class="progress-dots" aria-label="Page progress">
+    <span class="dot current"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
